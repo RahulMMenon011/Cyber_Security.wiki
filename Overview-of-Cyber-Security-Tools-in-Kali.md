@@ -73,6 +73,44 @@ Service Enumeration
 
 >Example:` nc -v target_host target_port`
 
+### 3. DMitry
+
+High Level Summary
+>DMitry is an open-source command-line tool designed for intelligence gathering during the reconnaissance phase of penetration testing or network assessments. It aims to collect as much information as possible about a target domain, including subdomains, IP addresses, network infrastructure, and more.
+
+Recommendations
+>Information Gathering Tool through which we can get all basic required information of it
+
+Methodologies
+>DMitry (Deepmagic Information Gathering Tool) is a reconnaissance tool designed for gathering intelligence about a target during network assessments or penetration testing.
+
+`dmitry -i 8.8.8.8`
+
+In this command the 'i' flag perform a whois lookup on the IP address of a host.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/e014ee83-0577-4844-ae49-c51b19181653)
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/931140e3-1f96-4570-bc22-7c702aee2073)
+
+`dmitry -w google.com`
+
+Here the 'w' flag perform a whois lookup on the domain name of a host
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/75f02e69-ba1c-4fae-9468-33788e96c5a4)
+
+`dmitry -s google.com`
+
+Here the 's' flag Perform a search for possible subdomains
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/4d9179e5-6916-4646-9fb8-8e4a75dafed3)
+
+`dmitry -e google.com`
+
+Here the 'e' flag perform a search for possible email addresses
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/2d07fd18-e8de-45f6-9450-743b51f60550)
+
+Service Enumeration
+>By this we can get to know which all are live application running on the system
 
 
 
