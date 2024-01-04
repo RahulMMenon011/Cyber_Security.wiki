@@ -190,6 +190,24 @@ Service Enumeration
 Penetration
 >We can get the information of open ports in that particular domain
 
+## Web Application Analysis Tools
+
+### 1. Burp Suite
+
+High-Level Summary
+>Burp Suite is a cybersecurity tool designed for web application security testing. It is help in finds bugs in the websites and is gui based tool.
+
+Recommendations
+>It is used to perform security testing in web application and also finding exploits in that surface.
+
+Methodologies
+
+Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+
+
+
+
 
 
 
