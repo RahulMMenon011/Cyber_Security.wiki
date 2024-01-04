@@ -112,5 +112,64 @@ Here the 'e' flag perform a search for possible email addresses
 Service Enumeration
 >By this we can get to know which all are live application running on the system
 
+## Vulnerability Analysis Tools
+
+### 1. Legion
+
+High Level Summary
+>Legion tool is a super-extensible and semi-automated network penetration testing framework.GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. It has the feature of real-time auto-saving of project results and tasks. 
+
+Recommendations
+>Automatic detection of CVEs (Common Vulnerabilities and Exposures) and CPEs (Common Platform Enumeration).
+
+Methedologies
+>Its free utility tool available in kali linux which is GUI Based and also we can customize it.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/7475aafa-d75b-428c-a913-f453143e58c9)
+
+we can use the ip address or url check the Vulnerability Analysis
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/beb20536-6259-4ac4-a04b-1b5d755214da)
+
+Several tools will be used for information gathering and find out the cVe(Common Vulnerability and exposure of the url or ip address)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/d17402d6-6c8a-463c-a602-28b3f9576280)
+
+Host, Port and protocol of the url
+
+Service Enumeration
+>N.A.
+
+Penetration
+>We can get the information of open ports of host and many more options like auto detecting CVE
+
+## 2. Lynis
+
+High Level Summary
+>Lynis is a widely used open-source security auditing tool for Unix and Linux-based systems. It is designed to perform system and security audits to identify potential vulnerabilities and configuration issues.
+
+Recommendations
+>Regularly run Lynis, address identified vulnerabilities and implement recommended hardening measures to ensure ongoing security compliance on your Linux system.
+
+Methodologies
+>Analyze the pentest report to identify high-priority vulnerabilities and misconfigurations flagged by the testers.
+
+`lynis audit system --forensics --verbose`
+
+Here the 'forensics' flag perform forensics on a running or mounted system and the 'verbose' flag gives a detailed output on screen.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/3bbefe67-49cf-42b9-9d1b-a4b0d1e08909)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/5019b0d9-5436-4641-8698-f1dcdf9eb09a)
+
+Lynis checks the system for security-related information, such as user accounts, system configurations, file permissions, and network settings. It identifies potential security risks and provides recommendations for improvement.
+
+Service Enumaration
+>N.A.
+
+### 3. Nikito
+
+
+
 
 
