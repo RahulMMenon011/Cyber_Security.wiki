@@ -169,6 +169,26 @@ Service Enumaration
 
 ### 3. Nikito
 
+High Level Summary
+>Nikto is an open-source web server scanner which performs comprehensive tests against web servers for multiple items.Nikto can check for server configuration items such as the presence of multiple index files, HTTP server options, and will attempt to identify installed web servers and software.
+
+Recommendations
+>This Tool is majorly used in port scanning and security audititng
+
+Methodologies
+>Its free utility tool available in kali linux
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/9882804c-e156-49ae-adf2-51c79e467731)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/473c8f14-4c4b-4130-b91f-3324260cced0)
+
+Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports.
+
+Service Enumeration
+>Nikto performs service enumeration by scanning web servers to identify open ports, extract banners for service identification, and assess configurations, aiding in the discovery of potential vulnerabilities and security risks.
+
+Penetration
+>We can get the information of open ports in that particular domain
 
 
 
