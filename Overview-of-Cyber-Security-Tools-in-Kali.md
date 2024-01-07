@@ -143,7 +143,7 @@ Service Enumeration
 Penetration
 >We can get the information of open ports of host and many more options like auto detecting CVE
 
-## 2. Lynis
+###  2. Lynis
 
 High Level Summary
 >Lynis is a widely used open-source security auditing tool for Unix and Linux-based systems. It is designed to perform system and security audits to identify potential vulnerabilities and configuration issues.
