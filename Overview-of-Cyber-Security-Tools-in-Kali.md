@@ -212,6 +212,42 @@ Using the proxy option with intercept turned on, we can intercept the http get r
 Service Enumeration
 >N.A.
 
+### 2. WPScan-(WordPress Scan)
 
+High-Level Summary
+>WordPress is known to have many flaws and vulnerabilities. WPScan will scan the WordPress website for its version, plugins, users and also has an in-built password cracker
+
+Recommendations
+>This is used specifically for Websites hosted on WordPress.
+
+Methodologies
+>Checking the version of WordPress used and associated vulnerabilities for that version.Checks for database dumps that may be openly accessible.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/d921567c-52d8-4db3-ade8-b53752a61e99)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/fbf41c67-b54b-4670-b219-10dfd2669354)
+
+
+Service Enumeration
+>N.A.
+
+### 3. WhatWeb
+
+High-Level Summary
+>WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+
+Recommendations
+>It scans website with aggression level set to 1 -v is for more readablility
+
+Methodologies
+>This tool can identify and recognize all the web technologies available on the target website. This tool can identify technologies used by websites such as blogging, content management system, all JavaScript libraries.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/5db3e388-4c4b-4133-a98d-d91a880c0b31)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>WhatWeb is responsible for grabbing particular information from the target website. Whatweb works as an information-gathering tool and can identify all the email addresses, SQL errors, technology used in the website.
 
 
