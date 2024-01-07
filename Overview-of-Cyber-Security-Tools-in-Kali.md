@@ -202,11 +202,15 @@ Recommendations
 
 Methodologies
 
-Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
-Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+* Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+* Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
 
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/33924c03-2742-4497-addf-f5b4b4c00693)
 
+Using the proxy option with intercept turned on, we can intercept the http get request from the user and modify the request according to our need.
 
+Service Enumeration
+>N.A.
 
 
 
