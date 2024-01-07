@@ -28,9 +28,34 @@ Splunk provides diverse visualization options, including charts, graphs, and tab
 
 Splunk offers versatile deployment options, supporting on-premises, cloud-based, or hybrid setups. Splunk Enterprise can be deployed as a single instance or as part of a distributed environment with multiple indexers, search heads, and forwarders.
 
+## Advantages:
+
+* Real-time Monitoring: Enables real-time monitoring and analysis of machine-generated data.
+* Scalability: Distributed architecture allows horizontal scaling to handle increasing data volumes.
+* Can add multiple Plug-ins so we can create our own customized dashboards
+* Search Capabilities - Powerful search language (SPL) for complex queries and analytics.
+* Large community support and numerous pre-built apps and integrations.
+
+## Disadvantages:
+
+* Licensing costs can be significant for large-scale deployments.
+* Setting up and maintaining Splunk in a distributed environment can be complex.
+* Requires significant hardware resources, especially for large deployments.
+* There should be enough knowledge to work with search queries and other apps so effectively one can resolve the security breaches
+
+## Features:
+
+* Search Processing Language (SPL): Allows complex querying and analysis.
+* Customized Dashboards: Enables creation of customizable visualizations and dashboards.
+* Machine Learning Toolkit: Allows predictive analytics and anomaly detection.
+* Data Ingestion: Supports various data sources and formats (logs, metrics, etc.).
+* Security and Compliance: Provides features for securing data and meeting compliance requirements.
+
 ## Steps to Install and Configure Splunk
 
 1. First of all install Splunk Enterprise on your host OS can be windows, kali Linux , Mac
+
+![WhatsApp Image 2024-01-07 at 14 26 32_77676aee](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/64e97afe-9530-4a32-bb7c-5d9043f9fba8)
 
 2. After Installing setup with Username and Password in Splunk Enterprise
 
