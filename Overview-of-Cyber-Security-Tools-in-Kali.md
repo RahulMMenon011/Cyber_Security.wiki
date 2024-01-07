@@ -411,3 +411,66 @@ Service Enumeration
 
 Penetration
 >N.A
+
+### 2. Radare2
+
+High-Level Summary
+>Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+
+Recommendations
+>Radare2 is used by a diverse group of individuals, including security professionals, researchers, and hobbyists. It is particularly useful for reverse engineers, who rely on tools like r2 to understand and analyze code at a low level. This article will introduce you to radare2 and explore its key features and benefits.
+
+Methodologies
+>Disassembling and analyzing code, Debugging with Radare2 is also possible
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/9884b747-2441-4283-acb5-edc331f8cb4b)
+
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
+
+## Exploitation tools
+
+### 1. Metasploit
+
+High-Level Summary
+>Metasploit is an open-source platform that supports vulnerability research, exploit development, and the creation of custom security tools.It contains many exploits and we can get exploit to many well known vulnerabilities. And it also supports some scanners to.
+
+Recommendations
+>None
+
+Methodologies
+>Metasploit is a powerful and widely used penetration testing framework that assists security professionals in identifying and exploiting vulnerabilities in computer systems. It provides a set of tools, resources, and exploits to test the security of a network or system
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/2d6896bf-7f11-4847-8cd9-df9d56794048)
+
+
+Service Enumeration
+>N.A.
+
+Penetration
+>The penetration testing use of Metasploit revolves around simulating real-world cyber attacks in a controlled environment to identify and address vulnerabilities in computer systems, networks, and applications.
+
+### 2. Searchsploit
+
+High-Level Summary
+>SearchSploit is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you.
+
+Recommendations
+>SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+
+Methodologies
+>suppose we are taking the vulnerable machine here i.e 192.168.219.129 we get some info about the services that are running on the port here take port 21 so the service running on the port 21 is vsftpd 2.3.4 if try check for the possible exploit in searchsploit we can get the result.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/2afe9fa3-9b80-4dc4-bb63-31b03bb1018b)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/0b69a10d-68d9-4796-b64c-e4afc47f145a)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
