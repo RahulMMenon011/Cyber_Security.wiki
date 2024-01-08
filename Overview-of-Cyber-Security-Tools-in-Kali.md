@@ -488,6 +488,8 @@ Recommendations
 Methodologies
 >This image shows the main page of the wireshark it contains many options for capturing the traffic the we select interface eg eth0 for etherenet we can see that some traffic going through eth0 we can select the interface and start the capture
 
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/a2eca1b9-5d88-4a76-85be-3608e77c2d16)
+
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/12bb0756-5b29-4148-8f6a-e36ecc11b028)
 
 
