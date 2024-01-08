@@ -534,3 +534,104 @@ Service Enumeration
 
 Penetration
 >Sometimes to manipulate the mac address we have to change the device Mac Address
+
+## Post Exploitation Tool
+
+### 2. Weevely
+
+High-Level Summary
+>Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+
+Recommendations
+>At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+
+Methodologies
+>suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/202f390b-0437-4ef5-abe4-362e48f6ce8a)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/26e9456d-953c-444f-b276-980d82f4fe69)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
+
+### 2. Mimikatz
+
+High-Level Summary
+>Mimikatz is also capable of assisting in lateral movements and privilege escalations. Attacks like Pass-the-Hash, Pass-the-Ticket, Over-Pass-the-Hash, Kerberoasting etc. can also be achieved with Mimikatz.
+
+Recommendations
+>Mimikatz abuses and exploits the Single Sign-On functionality of Windows Authentication that allows the user to authenticate himself only once in order to use various Windows services.
+
+Methodologies
+>After a user logs into Windows, a set of credentials is generated and stored in the Local Security Authority Subsystem Service (LSASS) in the memory. As the LSASS is loaded in memory, when invoked mimikatz loads its dynamic link library (dll) into the library from where it can extract the credential hashes and dumps them onto the attacking system, and might even give us cleartext passwords.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/625bf74c-bac1-43cd-a076-65b69d3405bc)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
+
+## Social Engineering Tools
+### 1. SET(Social Engineering Tool kit)
+
+High-Level Summary
+>The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+
+Recommendations
+>The Spear-phishing module allows you to specially craft email messages and send them to your targeted victims with attached FileFormatmalicious payloads. For example, sending malicious PDF document which if the victim opens, it will compromise the system.
+
+Methodologies
+>The web attack module is a unique way of utilizing multiple web-based attacks in order to compromise the intended victim. This module is used by performing phishing attacks against the victim if they click the link. There is a wide variety of attacks that can occur once they click a link.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/229d81fc-99f6-4004-ba5a-43edd3196eba)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
+
+## Forensic Tools
+### 1. BinWalk
+
+High-Level Summary
+>Binwalk is a great tool when we have a binary image and have to extract embedded files and executable codes out of them.
+
+Recommendations
+>It is even used to identify the files and codes which are embedded inside the firmware images. Binwalk is compatible with magic signatures for UNIX file utility as it uses libmagic library.
+
+Methodologies
+>binwalk supports a variety of command-line options that allow you to customize the analysis and extraction process, such as the signature database to use, the output format, or the extraction options. You can use these options to fine-tune the analysis and extraction to suit your needs.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/76e6e14a-2c1f-4549-b723-7ba84e43aecd)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
+
+### 2. Autopsy
+
+High-Level Summary
+>Autopsy is a digital forensics tool that is used to gather the information form forensics. Or in other words, this tool is used to investigate files or logs to learn about what exactly was done with the system.
+
+Recommendations
+>It could even be used as a recovery software to recover files from a memory card or a pen drive.
+
+Methodologies
+>Autopsy comes pre-installed in Kali Linux Just type “autopsy” in the terminal.
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/99ef3e3e-ad08-4f4e-99f0-d59522a16e5f)
+
+Service Enumeration
+>N.A.
+
+Penetration
+>N.A
