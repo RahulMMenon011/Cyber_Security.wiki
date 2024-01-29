@@ -37,6 +37,25 @@ search terms are not case senstive and booleans also we can use Boolean operatio
 
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/9a297246-17de-4f11-a1ee-dc547351af9b)
 
-### 6.What are commands ? Search splunk language contain 5 component’s a. search term - Fiundationof search query. b. commands - Commands is used to customize the log as per the need likecharts, statistics and formatting. c. functions - How we need to display the charts and evaluate theresults. d. arguments - It is the variables which we want to apply in the functions. e. clauses - It willgroup the result as per the requirement.
+### 6.What are commands ? Search splunk language contain 5 component’s a. search term - Foundation of search query. b. commands - Commands is used to customize the log as per the need likecharts, statistics and formatting. c. functions - How we need to display the charts and evaluate theresults. d. arguments - It is the variables which we want to apply in the functions. e. clauses - It willgroup the result as per the requirement.
 
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/7b8c25f1-b3e6-4e35-8fbb-6737ccae41a2)
+
+### 7.What are knowledge objects? It is tools that help you discover and analyse the data, will begrouped in 5 categories . a.Data Interpretation b.Data classifications c.Data Enrichment d.DataNormalisation e.Data Model Knowleage object is use full for several reasons it can be create byone user and share with other user with permission granted. It is powerful tool for yourdeployment Data Interpretation - Fields
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/f71c3be8-b7f2-48cb-88dc-4a5b4226c895)
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/90423da5-217e-4058-9fe2-24d566eb9b77)
+
+### 8.Creating Reports Customize the report using visualization trick and statistics charts
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/c04de4ca-3e80-46e2-a4f6-1267e4357a21)
+
+### 9.Creating Dashboards Creating new dashboard for User
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/f29178bf-3cdd-46eb-87ac-73f0e8a0fb03)
+
+### 10.Dashboard Studio Classic Dashboard
+
+![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/c0281d51-6591-4640-a466-586b666e38c4)
+
