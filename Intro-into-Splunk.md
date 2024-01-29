@@ -1,4 +1,5 @@
-### 1. What is splunk ? Splunk's software can be used to examine, monitor, and search for machinegenerated
+### 1. What is splunk ? 
+Splunk's software can be used to examine, monitor, and search for machinegenerated
 big data through a browser-like interface.
 
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/c3482aec-5b64-45e8-873f-a08e65c18917)
