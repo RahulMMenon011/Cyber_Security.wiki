@@ -37,11 +37,13 @@ search terms are not case senstive and booleans also we can use Boolean operatio
 
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/9a297246-17de-4f11-a1ee-dc547351af9b)
 
-### 6.What are commands ? Search splunk language contain 5 component’s a. search term - Foundation of search query. b. commands - Commands is used to customize the log as per the need likecharts, statistics and formatting. c. functions - How we need to display the charts and evaluate theresults. d. arguments - It is the variables which we want to apply in the functions. e. clauses - It willgroup the result as per the requirement.
+### 6.What are commands ? 
+Search splunk language contain 5 component’s a. search term - Foundation of search query. b. commands - Commands is used to customize the log as per the need likecharts, statistics and formatting. c. functions - How we need to display the charts and evaluate theresults. d. arguments - It is the variables which we want to apply in the functions. e. clauses - It willgroup the result as per the requirement.
 
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/7b8c25f1-b3e6-4e35-8fbb-6737ccae41a2)
 
-### 7.What are knowledge objects? It is tools that help you discover and analyse the data, will begrouped in 5 categories . a.Data Interpretation b.Data classifications c.Data Enrichment d.DataNormalisation e.Data Model Knowleage object is use full for several reasons it can be create byone user and share with other user with permission granted. It is powerful tool for yourdeployment Data Interpretation - Fields
+### 7.What are knowledge objects? 
+It is tools that help you discover and analyse the data, will begrouped in 5 categories . a.Data Interpretation b.Data classifications c.Data Enrichment d.DataNormalisation e.Data Model Knowleage object is use full for several reasons it can be create byone user and share with other user with permission granted. It is powerful tool for yourdeployment Data Interpretation - Fields
 
 ![image](https://github.com/RahulMMenon011/Cyber_Security/assets/140642506/f71c3be8-b7f2-48cb-88dc-4a5b4226c895)
 
